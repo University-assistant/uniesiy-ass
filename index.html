@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المساعد الجامعي الذكي</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="logo.jpg" alt="الشعار" class="site-logo">
+            <span class="brand-name">المساعد الجامعي الذكي</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#" class="nav-link active" data-target="home">الرئيسية</a></li>
+                <li><a href="#" class="nav-link" data-target="about">من نحن</a></li>
+                <li><a href="#" class="nav-link" data-target="services">ماذا يقدم؟</a></li>
+                <li><a href="#" class="nav-link" data-target="features">لماذا تختارنا؟</a></li>
+                <li><a href="#" class="nav-link" data-target="download">صفحة التحميل</a></li>
+                <li><a href="#" class="nav-link" data-target="team">فريق العمل</a></li>
+                <li><a href="#" class="nav-link" data-target="contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="home" class="page-section active">
+            <div class="welcome-box">
+                <img src="logo.jpg" alt="شعار الواجهة" class="main-hero-logo">
+                <h1>المساعد الجامعي الذكي</h1>
+                <p class="hero-desc">رفيقك الأكاديمي الذكي الذي يساعدك في الوصول إلى المعلومات الجامعية بسرعة وسهولة، ويوفر إجابات فورية حول المواد الدراسية، الجداول، التعليمات، والأنشطة الجامعية.</p>
+                <button class="btn" onclick="navigateTo('services')">استكشف الخدمات</button>
+            </div>
+        </section>
+
+        <section id="about" class="page-section">
+            <div class="section-card">
+                <h2>من نحن</h2>
+                <p>تم تطوير المساعد الجامعي الذكي لمساعدة طلبة الجامعة في الحصول على المعلومات الأكاديمية والإدارية بسهولة باستخدام تقنيات الذكاء الاصطناعي الحديثة.</p>
+            </div>
+        </section>
+
+        <section id="services" class="page-section">
+            <h2>ماذا يقدم؟</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <i class="fa-solid fa-book card-icon"></i>
+                    <h3>معلومات عن المواد الدراسية</h3>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-calendar-days card-icon"></i>
+                    <h3>المساعدة في الجداول والمحاضرات</h3>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-graduation-cap card-icon"></i>
+                    <h3>الإجابة عن الاستفسارات الأكاديمية</h3>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-bullhorn card-icon"></i>
+                    <h3>آخر الإعلانات والأخبار الجامعية</h3>
+                </div>
+                <div class="card" style="grid-column: span 2;">
+                    <i class="fa-solid fa-robot card-icon"></i>
+                    <h3>دعم ذكي على مدار الساعة</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="page-section">
+            <h2>لماذا تختار المساعد الجامعي الذكي؟</h2>
+            <div class="features-list">
+                <div class="feature-item"><i class="fa-solid fa-bolt text-icon"></i> سرعة في الوصول للمعلومة.</div>
+                <div class="feature-item"><i class="fa-solid fa-wand-magic-sparkles text-icon"></i> واجهة سهلة الاستخدام.</div>
+                <div class="feature-item"><i class="fa-solid fa-clock text-icon"></i> متوفر في أي وقت.</div>
+                <div class="feature-item"><i class="fa-solid fa-brain text-icon"></i> يعتمد على تقنيات الذكاء الاصطناعي الحديثة.</div>
+                <div class="feature-item"><i class="fa-solid fa-user-graduate text-icon"></i> مصمم خصيصًا لخدمة الطلبة.</div>
+            </div>
+        </section>
+
+        <section id="download" class="page-section">
+            <div class="section-card" style="text-align: center;">
+                <h2>صفحة التحميل</h2>
+                <p style="margin-bottom: 25px; text-align: center;">يمكنك الآن تحميل تطبيق المساعد الجامعي الذكي أو الملفات الملحقة مباشرة بالضغط على الزر أدناه.</p>
+                <a href="#" id="download-btn" class="btn download-page-btn">
+                    <i class="fa-solid fa-cloud-arrow-down" style="margin-left: 8px;"></i> تحميل الآن
+                </a>
+            </div>
+        </section>
+
+        <section id="team" class="page-section">
+            <div class="section-card">
+                <h2>فريق العمل</h2>
+                <p>تم تطوير هذا المشروع بواسطة فريق من طلبة قسم الذكاء الاصطناعي في كلية علوم الحاسوب والرياضيات، بهدف توظيف الذكاء الاصطناعي لخدمة المجتمع الأكاديمي.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="page-section">
+            <h2>تواصل معنا</h2>
+            <p>هل لديك استفسار أو اقتراح؟</p>
+            <p class="sub-contact-text">راسلنا وسنعمل على مساعدتك في أقرب وقت.</p>
+
+            <div class="social-icons-container">
+                <a href="https://www.facebook.com/share/1CdQmhgRVz/" target="_blank" class="social-icon facebook" title="فيسبوك">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.instagram.com/ftr.ai_26?igsh=MTFhZHV6aWcxYmF4aw==" target="_blank" class="social-icon instagram" title="انستغرام">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/9647737041207" target="_blank" class="social-icon whatsapp" title="واتساب">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="mailto:futureaiteam26@gmail.com" class="social-icon email" title="بريد إلكتروني">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
